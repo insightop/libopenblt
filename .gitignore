@@ -3,3 +3,5 @@
 dist/
 node_modules/
 .codegraph/daemon.pid
+
+.DS_Store
